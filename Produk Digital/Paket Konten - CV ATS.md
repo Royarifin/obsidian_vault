@@ -68,8 +68,8 @@ Rotasi: Edukasi → Before-After → Soft Sell → ulang.
 - CTA: "Checkout di link bio, selesai hari ini"
 - Caption: "Template CV ATS + Surat Lamaran ✅ File Word bisa diedit ✅ Siap kirim ke HRD #cv #lamarkerja"
 
-### 10. "Harga kopi, hasil kayak dijasa konsultan"
-- Hook: "Gak perlu bayar ratusan ribu buat CV profesional."
+### 10. "Harga kopi, hasil kayak jasa konsultan"
+- Hook: "Nggak perlu bayar ratusan ribu buat CV profesional."
 - Isi: tampil harga → bandingkan sama jasa (yang mulai Rp50rb+)
 - CTA: "Link bio ya"
 - Caption: "CV ATS Friendly cuma seharga kopi ☕ #cvats #freshgraduate #lamarkerja"
