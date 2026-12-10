@@ -1,0 +1,65 @@
+FORM DATA CV
+=============
+
+Halo! Biar hasil CV-nya maksimal, isi data di bawah ini ya.
+Kalau ada bagian yang belum ada, boleh tulis "-" atau tanya saya dulu.
+
+--- 1. DATA DIRI ---
+Nama lengkap        :
+No. HP / WhatsApp   :
+Email               :
+Kota                :
+LinkedIn (opsional) :
+Posisi/Profesi yang dilamar :
+
+--- 2. RINGKASAN SINGKAT (2-3 baris) ---
+(Jelaskan siapa kamu + pengalaman + kekuatan utama. Contoh: "Digital Marketing
+dengan 4 tahun pengalaman... naikkan penjualan 2x...")
+:
+:
+
+--- 3. PENGALAMAN KERJA / ORGANISASI (yang terbaru dulu) ---
+Pengalaman 1:
+  Nama Perusahaan :
+  Jabatan         :
+  Periode         : (contoh: Jan 2023 - Sekarang)
+  Kota            :
+  Tugas & hasil (3 poin, pakai angka kalau bisa):
+   - 
+   - 
+   - 
+
+Pengalaman 2:
+  Nama Perusahaan :
+  Jabatan         :
+  Periode         :
+  Kota            :
+  Tugas & hasil:
+   - 
+   - 
+
+(Tambah Pengalaman 3, 4, dst kalau ada)
+
+--- 4. PENDIDIKAN ---
+Jenjang & Jurusan   :
+Nama Kampus/Sekolah :
+Tahun               :
+IPK / Nilai (opsional):
+
+--- 5. KEAHLIAN (Skills) ---
+(contoh: Excel, Canva, desain, public speaking, bahasa...)
+ -
+ -
+ -
+ -
+
+--- 6. SERTIFIKASI / PENGHARGAAN (kalau ada) ---
+ -
+ -
+
+--- 7. TAMBAHAN ---
+Warna favorit / gaya yang diinginkan :
+Bahasa CV (Indonesia / Inggris)      :
+Catatan lain                         :
+
+Terima kasih! CV akan saya proses maksimal 1x24 jam ya 🙏
